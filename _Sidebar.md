@@ -1,4 +1,3 @@
-* Home
-
+* [[Home|Home]]
 * Users
-+ FAQs
+    * FAQs
