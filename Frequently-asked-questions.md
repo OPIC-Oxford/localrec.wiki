@@ -1,6 +1,6 @@
 # Frequently asked questions 
 * [What is the format of the CMM file used to provide a vector defining a subunit of interest?](#FAQ-1)
-* [What does --align_subparticles option do?(#FAQ-2)
+* [What does --align_subparticles option do?](#FAQ-2)
 
 <a name="FAQ-1"></a>
 ##What is the format of the CMM file used to provide a vector defining a subunit of interest?
