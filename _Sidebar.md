@@ -1,2 +1,3 @@
 * [[Home|Home]]
-* [[FAQs|Frequently-asked-questions]]
+    * [[How to Install|How-to-install]]
+    * [[FAQs|Frequently-asked-questions]]
