@@ -12,5 +12,5 @@ The CMM file should have the following format. The first marker defines the star
     </marker_set>
 
 <a name="FAQ-2"></a>
-##What does --align_subparticles option do
+##What does --align_subparticles option do?
 Option --align_subparticles will align the vector defining the orientation of the subunit on the Z-axis. For example, if the vector defines a 5-fold vertex of icosahedrally symmetric virus, this option will align the 5-fold axis of the reconstructed subparticle map on Z. 
