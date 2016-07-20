@@ -1,5 +1,5 @@
 # Frequently asked questions 
-* [What is the format of the CMM file used to provide a vector defining a subunit of interest?](FAQ-1)
+* [What is the format of the CMM file used to provide a vector defining a subunit of interest?](#FAQ-1)
 
 <a name="FAQ-1"></a>
 ##What is the format of the CMM file used to provide a vector defining a subunit of interest?
