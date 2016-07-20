@@ -1,3 +1,3 @@
 * [[Home|Home]]
 * Users
-    * FAQs
+    * [[FAQs|Frequently-asked-questions]]
