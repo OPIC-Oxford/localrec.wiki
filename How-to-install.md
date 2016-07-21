@@ -3,16 +3,15 @@ Go to the directory where you want to install Localized Reconstruction, and clon
     git clone https://github.com/OPIC-Oxford/localrec.git
     cd localrec
 
-Git will create a localrec/ directory under your current path; you do not need to create it manually.
+Git will create a <code>localrec/</code> directory under your current path; you do not need to create it manually.
 
-Then add localrec/lib in your PYTHONPATH. How to do this depends on your operating system and its configuration. 
+Then add <code>/localrec/lib</code> in your PYTHONPATH. How to do this depends on your operating system and its configuration. 
 
-For Bash shell, add something like this to your ~/.bashrc file (or ~/.bash_profile). Here it is assumed that ~/apps is the install location:
+For Bash shell, add something like this to your <code>~/.bashrc</code> file (or <code>~/.bash_profile</code>). Here it is assumed that <code>~/apps</code> is the install location:
 
     PYTHONPATH=~/apps/localrec/lib
     export PYTHONPATH
 
-If you're using C shell, add something like this to your ~/.cshrc
+If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
     setenv PYTHONPATH ~/apps/localrec/lib
-
