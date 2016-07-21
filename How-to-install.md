@@ -18,7 +18,7 @@ If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
     setenv PYTHONPATH ~/apps/localrec/lib
 
-#Upgrade
+###Upgrade
 
 To update the package, just download the latest version from GitHub:
 
