@@ -1,3 +1,5 @@
+###Install the first version
+
 Go to the directory where you want to install Localized Reconstruction, and clone it from GitHub (first install git if not present in your system):
 
     git clone https://github.com/OPIC-Oxford/localrec.git
@@ -15,3 +17,10 @@ For Bash shell, add something like this to your <code>~/.bashrc</code> file (or 
 If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
     setenv PYTHONPATH ~/apps/localrec/lib
+
+#Upgrade
+
+To update the package, just download the latest version from GitHub:
+
+    git pull
+
