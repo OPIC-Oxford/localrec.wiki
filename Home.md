@@ -6,4 +6,6 @@ Localized Reconstruction is a general method for the localized three-dimensional
 
 * [[How to install|How-to-install]]
 
+* [[How to run|How-to-run]]
+
 * [[Frequently asked questions|Frequently-asked-questions]]
