@@ -1,9 +1,9 @@
 The main input to the script is a STAR file from Relion 3D classification or 3D refinement. Normally the script is run in four steps:
 
-1. Prepare particles.
-2. Create subparticles.
-3. Extract subparticles.
-4. Reconstruct subparticles.
+1. Prepare particles. (Optionally part of the signal is subtracted from the particle images.)
+2. Create subparticles. (Subparticle coordinates and orientations are calculated.)
+3. Extract subparticles. (Subparticles are extracted from particle images.)
+4. Reconstruct subparticles. (A reconstruction of the subparticle is calculated.)
 
 After these steps have been executed, the subparticle STAR file and 3D reconstruction can be used as inputs for 3D classification or 3D refinement of subparticles in Relion.
 
