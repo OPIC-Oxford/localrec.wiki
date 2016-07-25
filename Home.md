@@ -4,7 +4,7 @@ Localized Reconstruction is a general method for the localized three-dimensional
 
 ###Current version
 
-These instructions are for version 1.2.0 (currently 1.2.0-beta version is available).
+These instructions are for version 1.2.0 (currently only 1.2.0-beta version is available).
 
 ###Getting started
 
