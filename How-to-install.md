@@ -18,9 +18,12 @@ If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
     setenv PYTHONPATH ~/apps/localrec/lib
 
+###Install required software
+
+Install Scipion from https://github.com/I2PC/scipion and follow the instructions to install Relion. 
+
 ###Upgrade
 
 To update the package, just download the latest version from GitHub:
 
     git pull
-
