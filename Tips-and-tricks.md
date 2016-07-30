@@ -1,4 +1,4 @@
-* [Using the in-built STAR file Python parser](TnT-1)
+* [Using the in-built STAR file Python parser](#TnT-1)
 
 <a name="TnT-1"></a>
 ### Using the in-built STAR file Python parser
