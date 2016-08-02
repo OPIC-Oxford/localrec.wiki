@@ -1,6 +1,20 @@
-* [Using the in-built STAR file Python parser](#TnT-1)
+* [Removing all but one subparticle by partial signal subtraction](#TnT-1)
+* [Using the in-built STAR file Python parser](#TnT-2)
 
-<a name="TnT-1"></a>
+<a name="TnT-2"></a>
+### Removing all but one subparticle by partial signal subtraction
+
+First create all symmetry related particles and save the orientations in a new STAR file:
+
+    relion_create_symmetry_related_particles.py --sym C12 --output particles_C12.star particles.star
+
+Then create a mask that removes one subparticle from the particle reconstruction.
+
+    relion_localized_reconstruction_mask.py --vector 1,0,0 --length 100 --particle_size 256 --radius 40
+
+Apply the mask on the particle reconstruction using your favourite software. Then run the <code>relion_localized_reconstruction</code> normally using the same parameters you used for creating the mask, and C1 symmetry for the particle (as now your particle is asymmetric). 
+
+<a name="TnT-2"></a>
 ### Using the in-built STAR file Python parser
 The packages includes PyRelion, a Python parser for RELION-style STAR files. This example shows how to use the parser from Scipion and how to copy one column to another column (here GroupNumber is copied to GroupName).
 
@@ -39,4 +53,3 @@ Make the script executable:
 And then run it:
 
     scipion run ./add_group.py
-
