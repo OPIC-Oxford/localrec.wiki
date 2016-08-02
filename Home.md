@@ -6,9 +6,10 @@ Localized Reconstruction is a general method for the localized three-dimensional
 
 These instructions are for version 1.2.0 (currently only 1.2.0-beta version is available).
 
-### Reference
+### References
 
 Is localized reconstruction is useful in your work, please cite:
+
 Ilca SL, Kotecha A, Sun X, Poranen MM, Stuart DI & Huiskonen JT (2015). Localized reconstruction of subunits from electron cryomicroscopy images of macromolecular complexes. Nat Commun 6, 8843.
 
 If you use partial signal subtraction as part of this methods, please cite also Bai et al. 2015 eLife.
