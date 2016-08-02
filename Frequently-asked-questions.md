@@ -1,6 +1,7 @@
 * [What is the format of the CMM file used to provide a vector defining a subunit of interest?](#FAQ-1)
 * [What does --align_subparticles option do?](#FAQ-2)
 * [Is there an easy way to define 5-fold (or 2-fold or 3-fold) axis of an icosahedrally symmetric particle?](#FAQ-3)
+* [How does localized reconstruction differ from other methods such as focussed classification?](#FAQ-4)
 
 <a name="FAQ-1"></a>
 ###What is the format of the CMM file used to provide a vector defining a subunit of interest?
@@ -23,3 +24,7 @@ To create subparticles for subunits at icosahedral symmetry axis, use these vect
 - all 2-folds, use --vector 0.000,0.000,1.000
 - all 3-folds, use --vector 0.382,0.000,1.000
 - all 5-folds, use --vector 0.000,0.618,1.000
+
+<a name="FAQ-4"></a>
+###How does localized reconstruction differ from other related methods such as focussed classification?
+The key difference in the localized reconstruction method is that smaller areas (subparticles) are extracted from the original particle images. This allows combining several substructures from a larger complex (60 in case of an icosahedrally symmetric assembly such as a virus, but lower symmetries are possible). Subparticles inherit their starting orientations from the particle they originated from, but the orientations can be further refined, around the new origin. Focussed classification methods typically focus on one local area within the particle structure, defined with a mask that is applied during classification. Both approaches are typically combined with partial signal subtraction (Bai et al. 2015 eLife).
