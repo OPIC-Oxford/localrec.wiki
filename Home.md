@@ -10,11 +10,11 @@ These instructions are for version 1.2.0 (currently only 1.2.0-beta version is a
 
 Is localized reconstruction is useful in your work, please cite:
 
-Ilca SL, Kotecha A, Sun X, Poranen MM, Stuart DI & Huiskonen JT (2015). Localized reconstruction of subunits from electron cryomicroscopy images of macromolecular complexes. Nat Commun 6, 8843.
+[Ilca SL, Kotecha A, Sun X, Poranen MM, Stuart DI & Huiskonen JT (2015). Localized reconstruction of subunits from electron cryomicroscopy images of macromolecular complexes. Nat Commun 6, 8843](http://www.nature.com/ncomms/2015/151104/ncomms9843/full/ncomms9843.html).
 
-If you use partial signal subtraction as part of this methods, please cite also Bai et al. 2015 eLife.
+If you use partial signal subtraction as part of this methods, please cite also [Bai et al. 2015 eLife](https://elifesciences.org/content/4/e11182).
 
-If you have used Scipion to run localized reconstruction, please cite also de la Rosa-Trevin et al. 2016 J Struct Biol.
+If you have used Scipion to run localized reconstruction, please cite also [de la Rosa-Trevin et al. 2016 J Struct Biol](http://www.sciencedirect.com/science/article/pii/S104784771630079X).
 
 ###Getting started
 
