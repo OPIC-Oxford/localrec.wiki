@@ -33,6 +33,8 @@ The key difference in the localized reconstruction method is that several smalle
 <a name="FAQ-5"></a>
 ###Why do I get an pyworkflow.utils error?
 If you get this error
-    import pyworkflow.utils as pwutils
-        ImportError: No module named pyworkflow.utils
+
+   import pyworkflow.utils as pwutils
+   ImportError: No module named pyworkflow.utils
+
 It probably means you forgot to add <code>scipion run</code> in front of the script command.
