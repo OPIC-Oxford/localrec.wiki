@@ -2,6 +2,7 @@
 * [What does --align_subparticles option do?](#FAQ-2)
 * [Is there an easy way to define 5-fold (or 2-fold or 3-fold) axis of an icosahedrally symmetric particle?](#FAQ-3)
 * [How does localized reconstruction differ from other methods such as focussed classification?](#FAQ-4)
+* [Why do I get an pyworkflow.utils error?](#FAQ-5)
 
 <a name="FAQ-1"></a>
 ###What is the format of the CMM file used to provide a vector defining a subunit of interest?
@@ -28,3 +29,8 @@ To create subparticles for subunits at icosahedral symmetry axis, use these vect
 <a name="FAQ-4"></a>
 ###How does localized reconstruction differ from other related methods such as focussed classification?
 The key difference in the localized reconstruction method is that several smaller areas (subparticles) are extracted from the original particle images. This allows combining several substructures from a larger complex (60 in case of an icosahedrally symmetric assembly such as a virus, but lower symmetries are possible). Subparticles inherit their starting orientations from the particle they originated from, but the orientations can be further refined, around the new origin. Focussed classification methods focus on only one local area within the particle structure, defined with a mask that is applied during 3D classification. In this method the rotations are relative to the particle origin and typically alignment is thus skipped in classification. Both approaches are typically combined with partial signal subtraction (Bai et al. 2015 eLife) and can benefit from relaxing particle symmetry either using the script provided <code>relion_create_symmetry_related_particles.py</code> (or <code>relion_particle_symmetry_expand</code> as part of Relion 2.0) (Scheres 2016 Methods Enzymol).
+
+<a name="FAQ-5"></a>
+###Why do I get an pyworkflow.utils error?
+You forgot to add <code>scipion run</code> in front of the script command.
+
