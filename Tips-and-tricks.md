@@ -48,10 +48,6 @@ And then add the following commands (the only difference is the first line):
     md.addLabels('rlnGroupName')
     md.write("groups.star")
 
-Make the script executable:
-
-    chmod 755 add_group.py
-
 And then run it:
 
     scipion run ./add_group.py
