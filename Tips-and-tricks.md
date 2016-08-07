@@ -50,4 +50,4 @@ And then add the following commands (the only difference is the first line):
 
 And then run it:
 
-    scipion run ./add_group.py
+    scipion run add_group.py
