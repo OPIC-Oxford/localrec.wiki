@@ -16,6 +16,12 @@ Then create a mask that removes one subparticle from the particle reconstruction
 
 Apply the mask on the particle reconstruction using your favourite software. Then run the <code>relion_localized_reconstruction.py</code> normally using the same parameters you used for creating the mask, and C1 symmetry for the particle (as now your particle is asymmetric) that is then used for subtracting the particle (and all but one subparticles) density from the raw particle images.
 
+If your substructures locate on symmetry axis, you will end up having duplicate subparticles extracted. To remove the duplicates from your subparticle.star file run:
+
+<code>scipion run relion_remove_overlapping_particles.py --mindist 1 --originalParticles --output subparticles_unique.star subparticles.star</code>
+
+<code>relion_remove_overlapping_particles.py</code> is available from [pyrelion-scripts](https://github.com/OPIC-Oxford/pyrelion-scripts) repository.
+
 <a name="TnT-2"></a>
 ### Using the in-built STAR file Python parser
 The packages includes PyRelion, a Python parser for RELION-style STAR files. This example shows how to use the parser from Scipion and how to copy one column to another column (here GroupNumber is copied to GroupName).
