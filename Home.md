@@ -8,7 +8,7 @@ These instructions are for version 1.2.0 (currently only 1.2.0-beta version is a
 
 ### References
 
-Is localized reconstruction is useful in your work, please cite:
+If localized reconstruction is useful in your work, please cite:
 
 [Ilca SL, Kotecha A, Sun X, Poranen MM, Stuart DI & Huiskonen JT (2015). Localized reconstruction of subunits from electron cryomicroscopy images of macromolecular complexes. Nat Commun 6, 8843](http://www.nature.com/ncomms/2015/151104/ncomms9843/full/ncomms9843.html).
 
