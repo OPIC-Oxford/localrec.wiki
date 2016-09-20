@@ -42,4 +42,4 @@ It probably means you forgot to add <code>scipion run</code> in front of the scr
 
 <a name="FAQ-6"></a>
 ###The subtraction seems not to work, I can see a shadow of my particle
-If you are using a map after postprocessing, try using the map that was produced by Refine3D or relion_reconstruct.
+If you are using a map after postprocessing, try using the map that was produced by Refine3D or relion_reconstruct instead. The values (amplitudes) in the map after post processing are scaled differently to the values in your data. 
