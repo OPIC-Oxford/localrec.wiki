@@ -3,6 +3,7 @@
 * [Is there an easy way to define 5-fold (or 2-fold or 3-fold) axis of an icosahedrally symmetric particle?](#FAQ-3)
 * [How does localized reconstruction differ from other methods such as focussed classification?](#FAQ-4)
 * [Why do I get an pyworkflow.utils error?](#FAQ-5)
+* [The subtraction seems not to work, I can see a shadow of my particle](#FAQ-6)
 
 <a name="FAQ-1"></a>
 ###What is the format of the CMM file used to provide a vector defining a subunit of interest?
@@ -38,3 +39,7 @@ If you get this error
         ImportError: No module named pyworkflow.utils
 
 It probably means you forgot to add <code>scipion run</code> in front of the script command.
+
+<a name="FAQ-6"></a>
+###The subtraction seems not to work, I can see a shadow of my particle
+If you are using a map after postprocessing, try using the map that was produced by Refine3D or relion_reconstruct.
