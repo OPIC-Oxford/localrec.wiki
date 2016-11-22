@@ -2,6 +2,8 @@
 
 Localized Reconstruction is a general method for the localized three-dimensional reconstruction of substructures bound to a larger particle. After determining the particle orientations via conventional methods, local areas corresponding to the subunits ('subparticles') can be extracted and treated as single particles.
 
+If you have any questions, please don't hesitate to contact us at serban@strubi.ox.ac.uk.
+
 ###Current version
 
 These instructions are for version 1.2.0 (currently only 1.2.0-beta version is available).
