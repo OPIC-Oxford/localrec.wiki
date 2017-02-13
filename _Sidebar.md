@@ -2,5 +2,5 @@
     * [[How to Install|How-to-install]]
     * [[How to Run|How-to-run]]
     * [[FAQs|Frequently-asked-questions]]
-* [[Using the Main Script|Using-the-script]]
+* [[Using the Main Script|Using-the-main-script]]
 * [[Tips and Tricks|Tips-and-tricks]]
