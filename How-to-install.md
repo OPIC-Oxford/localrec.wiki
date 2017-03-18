@@ -1,4 +1,4 @@
-###Install the first version
+### Install the first version
 
 Go to the directory where you want to install Localized Reconstruction, and clone it from GitHub (first install git if not present in your system):
 
@@ -18,11 +18,11 @@ If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
     setenv PYTHONPATH ~/apps/localrec/lib
 
-###Install required software
+### Install required software
 
 Install Scipion from https://github.com/I2PC/scipion and follow the instructions to install Relion. 
 
-###Upgrade
+### Upgrade
 
 To update the package, just download the latest version from GitHub:
 
