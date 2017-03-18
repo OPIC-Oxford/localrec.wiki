@@ -1,10 +1,10 @@
-##Localized Reconstruction
+## Localized Reconstruction
 
 Localized Reconstruction is a general method for the localized three-dimensional reconstruction of substructures bound to a larger particle. After determining the particle orientations via conventional methods, local areas corresponding to the subunits ('subparticles') can be extracted and treated as single particles.
 
 If you have any questions, please don't hesitate to contact us at serban@strubi.ox.ac.uk.
 
-###Current version
+### Current version
 
 These instructions are for version 1.2.0 (currently only 1.2.0-beta version is available).
 
@@ -18,7 +18,7 @@ If you use partial signal subtraction as part of this method, please cite also [
 
 If you have used Scipion to run localized reconstruction, please cite also [de la Rosa-Trevin et al. 2016 J Struct Biol](http://www.sciencedirect.com/science/article/pii/S104784771630079X).
 
-###Getting started
+### Getting started
 
 * [[How to install|How-to-install]]
 
