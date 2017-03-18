@@ -7,7 +7,7 @@ The main input to the script is a STAR file from Relion 3D classification or 3D 
 
 After these steps have been executed, the subparticle STAR file and 3D reconstruction can be used as inputs for 3D classification or 3D refinement of subparticles in Relion.
 
-##A simple example
+## A simple example
 
 Example to run steps 1-3 simultaneously:
 
