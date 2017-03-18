@@ -11,7 +11,7 @@ First create all symmetry related particles and save the orientations in a new S
 
 Then create a mask that removes one subparticle from the particle reconstruction.
 
-    relion_localized_reconstruction_mask.py --vector 1,0,0 /
+    xmipp_localized_reconstruction_mask.py --vector 1,0,0 /
     --length 100 --particle_size 256 --radius 40
 
 Apply the mask on the particle reconstruction using your favourite software. Then run the <code>relion_localized_reconstruction.py</code> normally using the same parameters you used for creating the mask, and C1 symmetry for the particle (as now your particle is asymmetric) that is then used for subtracting the particle (and all but one subparticles) density from the raw particle images.
