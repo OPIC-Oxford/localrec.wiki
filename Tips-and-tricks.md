@@ -20,8 +20,6 @@ If your substructures locate on symmetry axis, you will end up having duplicate 
 
 <code>scipion run relion_remove_overlapping_particles.py --mindist 1 --originalParticles --output subparticles_unique.star subparticles.star</code>
 
-<code>relion_remove_overlapping_particles.py</code> is available from [pyrelion-scripts](https://github.com/OPIC-Oxford/pyrelion-scripts) repository.
-
 <a name="TnT-2"></a>
 ### Using the in-built STAR file Python parser
 The packages includes PyRelion, a Python parser for RELION-style STAR files. This example shows how to use the parser from Scipion and how to copy one column to another column (here GroupNumber is copied to GroupName).
