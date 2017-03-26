@@ -34,7 +34,7 @@ Next, the particles orientations can be rotated, either by providing a vector or
 
 <code>scipion run relion_rotate_particles.py --vector 1,0,0 --output particles_relax_rot.star particles_relax.star</code>
 
-To check that this has worked, use <code>relion_reconstruct</code> to reconstruct with C2 symmetry. The reconstruction is now in the C2-symmetry convention.
+To check that this has worked, use <code>relion_reconstruct</code> to reconstruct with C2 symmetry. The reconstruction should be now in the C2-symmetry convention.
 
 If a rotation around all three Euler angles is required, instead of the <code>--vector</code> option use the <code>--angles</code> option. For example, if a 90-degree rotation around the Z-axis is required, use the following command:
 
