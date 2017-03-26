@@ -44,7 +44,7 @@ This will align the map as above, but it will be rotated 90 degrees around the Z
 
 <a name="TnT-3"></a>
 ### Using the in-built STAR file Python parser
-The packages includes PyRelion, a Python parser for RELION-style STAR files. This example shows how to use the parser from Scipion and how to copy one column to another column (here GroupNumber is copied to GroupName).
+The package includes PyRelion, a Python parser for RELION-style STAR files. This example shows how to use the parser from Scipion and how to copy one column to another column (here GroupNumber is copied to GroupName).
 
 Launch Python from Scipion (or use system's default python instead and make sure PyRelion is in PYTHONPATH):
 
