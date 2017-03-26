@@ -24,7 +24,7 @@ If your substructures locate on symmetry axis, you will end up having duplicate 
 <a name="TnT-2"></a>
 ### Reorienting all particles
 
-Sometimes it is necessary to rotate all particles into a new symmetry convention. For example, a particle with D8 symmetry has the 8-fold symmetry axis aligned on the Z-axis and 2-fold symmetry axis on the X-axis (and also on the Y-axis). This example shows how to align the particles so that the 2-fold axis becomes aligned on the Z-axis. 
+Sometimes it is necessary to rotate all particles into a new symmetry convention. For example, a particle with D8 symmetry has an 8-fold symmetry axis aligned on the Z-axis and 2-fold symmetry axis on the X-axis (and also on the Y-axis). This example shows how to align the particles so that the 2-fold axis becomes aligned on the Z-axis. 
 
 First, it is necessary to relax the symmetry of the original symmetry group. Each of the original orientations is randomised over all the orientations that are equivalent in the D8 symmetry group:
 
