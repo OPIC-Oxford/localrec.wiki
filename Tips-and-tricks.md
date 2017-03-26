@@ -1,7 +1,8 @@
 * [Removing all but one subparticle by partial signal subtraction](#TnT-1)
-* [Using the in-built STAR file Python parser](#TnT-2)
+* [Reorienting all particles](#TnT-2)
+* [Using the in-built STAR file Python parser](#TnT-3)
 
-<a name="TnT-2"></a>
+<a name="TnT-1"></a>
 ### Removing all but one subparticle by partial signal subtraction
 
 First create all symmetry related particles and save the orientations in a new STAR file:
@@ -21,6 +22,27 @@ If your substructures locate on symmetry axis, you will end up having duplicate 
 <code>scipion run relion_remove_overlapping_particles.py --mindist 1 --originalParticles --output subparticles_unique.star subparticles.star</code>
 
 <a name="TnT-2"></a>
+### Reorienting all particles
+
+Sometimes it is necessary to rotate all particles into a new symmetry convention. For example a particle with D8 symmetry has the 8-fold symmetry axis aligned on Z-axis and 2-fold symmetry axis on the X-axis (and also Y-axis). This example shows how to align the particles so that the 2-fold axis becomes aligned on the Z-axis. 
+
+First, it is necessary to relax the symmetry of the original symmetry group. Each of the original orientations is randomised over all the orientations that are equivalent in the D8 symmetry group:
+
+<code>scipion run relion_create_symmetry_particles.py --sym D8 --random --output particles_relax.star particles.star</code>
+
+Next the particles orientations can be rotated, either by providing a vector or three Euler angles. To orient the symmetry axis from X-axis to the Z-axis, use the following command:
+
+<code>scipion run relion_rotate_particles.py --vector 1,0,0 --output particles_relax_rot.star particles_relax.star</code>
+
+To check that this has worked, user <code>relion_reconstruct</code> to reconstruct with C2 symmetry.
+
+If a rotation around the Z-axis is required, user the following command:
+
+<code>scipion run relion_rotate_particles.py --angles 0,90,90 --output particles_relax_rot.star particles_relax.star</code>
+
+This will align the map as above, but it will be rotated 90 degrees around Z-axis.
+
+<a name="TnT-3"></a>
 ### Using the in-built STAR file Python parser
 The packages includes PyRelion, a Python parser for RELION-style STAR files. This example shows how to use the parser from Scipion and how to copy one column to another column (here GroupNumber is copied to GroupName).
 
