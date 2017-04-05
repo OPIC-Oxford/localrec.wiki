@@ -20,7 +20,7 @@ If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
 ### Install required software
 
-Install Scipion from https://github.com/I2PC/scipion and follow the instructions to install Relion. 
+Install Scipion (release-1.1 at the moment) from https://github.com/I2PC/scipion and follow the instructions to install Relion. 
 
 ### Upgrade
 
