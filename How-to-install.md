@@ -9,7 +9,7 @@ Git will create a <code>localrec/</code> directory under your current path; you 
 
 Then add <code>/localrec/lib</code> in your PYTHONPATH. How to do this depends on your operating system and its configuration. 
 
-For Bash shell, add something like this to your <code>~/.bashrc</code> file (or <code>~/.bash_profile</code>). Here it is assumed that <code>~/apps</code> is the install location:
+For Bash shell, add something like this to your <code>.bashrc</code> file (or <code>.bash_profile</code>). Here it is assumed that <code>~/apps</code> is the install location:
 
     PYTHONPATH=~/apps/localrec/lib
     export PYTHONPATH
