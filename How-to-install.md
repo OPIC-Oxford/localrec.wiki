@@ -4,7 +4,7 @@ The easiest way to use Localized Reconstruction is from the Scipion GUI. First f
 
     ./scipion install --help
 
-Then install it, together with relion. For example:
+Then install it, together with Relion. For example:
 
     ./scipion install --no-xmipp localrec-1.2.0 relion-1.4
 
