@@ -8,7 +8,7 @@ Then install it, together with Relion. For example:
 
     ./scipion install --no-xmipp localrec-1.2.0 relion-1.4
 
-Finally make sure that the required packages are in your <code>~/.config/scipion/scipion.conf/</code> file.
+Finally make sure that the required packages are in your <code>~/.config/scipion/scipion.conf</code> file.
 
     LOCALREC_HOME = %(EM_ROOT)s/localrec-1.2.0
     LOCALREC_RELION_HOME = %(EM_ROOT)s/relion-1.4
