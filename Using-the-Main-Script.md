@@ -1,3 +1,5 @@
+Note that the preferred way is to run the method from Scipion GUI. These instructions refer to using the script from command line.
+
 The main input to the script is a STAR file from Relion 3D classification or 3D refinement. Normally the script is run in four steps:
 
 1. **Prepare particles.** (Optionally part of the signal is subtracted from the particle images.)
