@@ -1,4 +1,21 @@
-### Install the first version
+### Install
+
+The easiest way to use Localized Reconstruction is from the Scipion GUI. First find the latest <code>localrec/</code> package that has been bundled with Scipion:
+
+    ./scipion install --help
+
+Then install it, together with relion. For example:
+
+    ./scipion install --no-xmipp localrec-1.2.0 relion-1.4
+
+Finally make sure that the required packages are in your <code>~/.config/scipion/scipion.conf/</code> file.
+
+    LOCALREC_HOME = %(EM_ROOT)s/localrec-1.2.0
+    LOCALREC_RELION_HOME = %(EM_ROOT)s/relion-1.4
+
+### Alternative instructions: Install the standalone version from OPIC-Oxford GitHub
+
+Note that these instructions refer to creating a standalone installation for command-line use which is generally not recommended.
 
 Go to the directory where you want to install Localized Reconstruction, and clone it from GitHub (first install git if not present in your system):
 
@@ -18,11 +35,11 @@ If you're using C shell, add something like this to your <code>~/.cshrc</code>
 
     setenv PYTHONPATH ~/apps/localrec/lib
 
-### Install required software
+## Install required software
 
-Install Scipion (release-1.1 at the moment) from https://github.com/I2PC/scipion and follow the instructions to install Relion. 
+Install Scipion (release-1.1) from https://github.com/I2PC/scipion and follow the instructions to install Relion. 
 
-### Upgrade
+## Upgrade
 
 To update the package, just download the latest version from GitHub:
 
