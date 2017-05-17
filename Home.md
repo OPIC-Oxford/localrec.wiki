@@ -6,7 +6,7 @@ If you have any questions, please don't hesitate to contact us at serban@strubi.
 
 ### Current version
 
-These instructions are for version 1.2.0 (currently only 1.2.0-beta version is available).
+These instructions are for version 1.2.0.
 
 ### References
 
