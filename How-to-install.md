@@ -1,10 +1,10 @@
 ### Install
 
-The easiest way to use Localized Reconstruction is from the Scipion GUI. First find the latest <code>localrec</code> package that has been bundled with Scipion:
+The easiest way to use Localized Reconstruction is from the Scipion GUI. This is available from version 1.1. First find the latest <code>localrec</code> package that has been bundled with Scipion:
 
     ./scipion install --help
 
-Then install it, together with Relion. For example:
+Then install it, together with Relion 1.4, which is required. For example:
 
     ./scipion install --no-xmipp localrec-1.2.0 relion-1.4
 
