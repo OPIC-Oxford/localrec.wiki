@@ -11,6 +11,6 @@ To use this new release in Scipion, please follow the following steps:
  
       patch SCIPION_HOME/pyworkflow/em/packages/opic/convert.py  LOCALREC_HOME/convert.diff
 
-      patch SCIPION_HOME/pyworkflow/em/packages/opic/protocol_localized.py  LOCALREC_HOME/protocol_localized.diff
+      patch SCIPION_HOME/pyworkflow/em/packages/opic/protocol_localized.py LOCALREC_HOME/protocol_localized.diff
 
 Here SCIPION_HOME and LOCALREC_HOME refer to your scipion and localrec paths, respectively.
