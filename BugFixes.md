@@ -9,8 +9,8 @@ To use this new release in Scipion, please follow the following steps:
 
 - Update Scipion protocol by applying two diff patch files convert.diff and protocol_localized.diff (in localrec folder) using these commands
  
-      patch SCIPION_HOME/pyworkflow/em/packages/opic/convert.py  LOCALREC_HOME/convert.diff
+      patch SCIPION_HOME/pyworkflow/em/packages/opic/convert.py localrec-1.2.1//convert.diff
 
-      patch SCIPION_HOME/pyworkflow/em/packages/opic/protocol_localized.py LOCALREC_HOME/protocol_localized.diff
+      patch SCIPION_HOME/pyworkflow/em/packages/opic/protocol_localized.py localrec-1.2.1/protocol_localized.diff
 
-Here SCIPION_HOME and LOCALREC_HOME refer to your scipion and localrec paths, respectively.
+Here SCIPION_HOME refers to your Scipion installation path.
