@@ -1,7 +1,3 @@
-### Install the latest version 1.2.2 (recommended option currently)
-
-Version 1.2.2 contains important bug fixes to reach high resolution. To install it, first follow the instructions below. Then update to version as follows. First manually extract the package 1.2.2 to Scipion software/em folder.  Change your Scipion configuration file to point to this version. Finally you need to apply two patches to upgrade the Scipion protocol.
-
 ### Install the version provided with Scipion
 
 The easiest way to use Localized Reconstruction is from the Scipion GUI. This is available from version 1.1. First find the latest <code>localrec</code> package that has been bundled with Scipion:
@@ -16,6 +12,10 @@ Finally make sure that the required packages are in your <code>~/.config/scipion
 
     LOCALREC_HOME = %(EM_ROOT)s/localrec-1.2.0
     LOCALREC_RELION_HOME = %(EM_ROOT)s/relion-1.4
+
+### Manually upgrading to version 1.2.1 (highly recommended)
+
+Version 1.2.1 contains important bug fixes to reach high resolution. To install it, first follow the instructions below. Then update to version as follows. First manually extract the package 1.2.1 to Scipion software/em folder.  Change your Scipion configuration file to point to this version. Finally you need to apply two patches to upgrade the Scipion protocol.
 
 ### Alternative instructions: Install the standalone version from OPIC-Oxford GitHub
 
