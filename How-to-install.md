@@ -15,7 +15,7 @@ Finally make sure that the required packages are in your <code>~/.config/scipion
 
 ### Manually upgrading to version 1.2.1 (highly recommended)
 
-Version 1.2.1 contains important bug fixes to reach high resolution. To install it, first follow the instructions below. Then update to version as follows. First manually extract the package 1.2.1 to Scipion software/em folder.  Change your Scipion configuration file to point to this version. Finally you need [apply two patch files](https://github.com/OPIC-Oxford/localrec/wiki/BugFixes) to upgrade the Scipion protocol itself.
+Version 1.2.1 contains important bug fixes to reach high resolution. To upgrade manually to this version [please follow these instructions](https://github.com/OPIC-Oxford/localrec/wiki/BugFixes).
 
 ### Alternative instructions: Install the standalone version from OPIC-Oxford GitHub
 
