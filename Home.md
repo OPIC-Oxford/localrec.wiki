@@ -8,7 +8,7 @@ If you have any questions regarding the method or its command line use as descri
 
 ### Current version
 
-These instructions are for version 1.2.1. Note that if you would like to use the current version with Scipion 1.2, you should apply the provided patch files to make Scipion protocols compatible.
+These instructions are for version 1.2.1. Note that if you would like to use the current version with Scipion, you should [apply the provided patch files](https://github.com/OPIC-Oxford/localrec/wiki/BugFixes) to make Scipion protocols compatible.
 
 ### References
 
